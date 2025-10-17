@@ -1,0 +1,39 @@
+## .NET ##
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Angular ##
+dist/
+node_modules/
+*.tgz
+*.tar.gz
+.npm
+
+## VS Code ##
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## Database ##
+*.mdf
+*.ldf
+*.db
+
+## Environment ##
+*.env
+*.env.local
+appsettings.Development.json
+
+## Logs ##
+*.log
+logs/
+
+## OS generated files ##
+.DS_Store
+Thumbs.db
